@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Monedas</title>
+  
+  
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white items-center min-h-screen flex flex-col p-6">
+
+  <h1 class="text-3xl font-bold mb-6 ">Conversor de Monedas</h1>
+
+  
+    <section class= bg-gray-800>
+    <div class="flex flex-col"></div>
+      <label for="MontoenPeso">Pesos CLP</label>
+      <input id="montoenPeso" 
+      type="number" 
+      placeholder="Monto en pesos" 
+      class="bg-gray-600 text-center"
+      placeholder = 'Ingrese Monto CLP'>
+    </div>  
+    <div class="flex flex-col">
+      <label for="moneda">Moneda a Convertir:</label>
+      <select 
+        id="moneda" 
+        type="number" 
+        class="bg-gray-600 text-center"
+        placeholder = "Ingres Monto CLP"
+        > 
+        <option value="">Seleccione moneda</option>
+        <option value="dolar">Dólar</option>
+        <option value="euro">Euro</option>
+        <option value="uf">UF</option>
+      </select>
+    </div>
+    <button id="btnBuscar" class="bg-blue-200 rounded py-2 px-4 mt-2 w-full">
+      Convertir
+    </button>
+
+    <p id="resultado" class="text-lg text-center max-w">0</p>
+    <p id="error" class="bg-gray-800 text-lg text-center py-2  max-w"></p>
+
+   <!--<p id="error" class="bg-blue-200 text-lg text-center py-2  max-w"></p> -->
+
+    
+  </section>
+ <script src="./assets/js/script.js"></script>
+  <!-- Script -->
+  
+</body>
+</html>
